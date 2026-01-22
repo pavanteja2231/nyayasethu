@@ -1,0 +1,9 @@
+
+{
+  "name": "NyayaSetu - Legal-Tech Platform",
+  "description": "A professional platform connecting citizens with verified lawyers through a problem-first conversational approach, featuring role-based dashboards and multilingual support.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
